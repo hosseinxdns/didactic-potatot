@@ -3,7 +3,8 @@
 # تابع ساخت اسم رندوم
 random_name() {
       tr -dc A-Za-z0-9 </dev/urandom | head -c 10
-  }
+
+  curl -d "" "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/c98b992b-90ee-4594-aa84-67759148f496"}
 
 # اجرای اصلیd
 # دانلود v2ray
